@@ -1,0 +1,22 @@
+{
+    "name": "MagniPi",
+    "short_name": "MagniPi",
+    "description": "Raspberry Pi Camera Microscope",
+    "start_url": "/",
+    "display": "fullscreen",
+    "background_color": "#000000",
+    "theme_color": "#00ff41",
+    "orientation": "landscape",
+    "icons": [
+        {
+            "src": "/static/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/static/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
